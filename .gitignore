@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/documents/*
+data/eval/*.json
+data/*.log
+data/feedback.db
+qdrant_storage/
+.pytest_cache/
+*.egg-info
+.claude/
+
+# Keep placeholders
+!data/documents/.gitkeep
+!data/eval/.gitkeep
